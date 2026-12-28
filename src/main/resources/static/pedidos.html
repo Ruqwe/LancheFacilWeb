@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LancheFácil - Pedidos</title><link rel="stylesheet" href="style.css"></head>
+<body data-pagina="pedidos">
+<header>LancheFácil</header>
+<main><h1>Pedidos</h1>
+<form id="form"><label>Cliente <select name="idCliente" required></select></label><label>Produto <select name="idProduto"></select></label><label>Quantidade <input name="quantidade" type="number" min="1" value="1"></label><button type="button" id="add">Adicionar item</button><button>Finalizar pedido</button></form><table></table><h2 id="total">Total: R$ 0,00</h2><nav><a href="menu.html">Voltar</a></nav>
+<p id="msg" role="status"></p></main>
+<script src="api.js"></script><script src="app.js"></script>
+</body></html>
